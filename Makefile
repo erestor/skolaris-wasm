@@ -26,7 +26,7 @@ ifeq "${MAKECMDGOALS}" "skolarisConsole"
 CXX = g++
 BUILD_DIR = build_console
 CFLAGSBUILD = -DNDEBUG -O3 -flto
-LDFLAGSBUILD = -O3 -flto -L${LIBBOOST} -lboost_filesystem -Wl,-rpath,/usr/local/lib/boost
+LDFLAGSBUILD = -O3 -flto -L${LIBBOOST} -Wl,-rpath,/usr/local/lib/boost
 endif
 
 ifeq "${MAKECMDGOALS}" "skolarisConsoleDebug"
